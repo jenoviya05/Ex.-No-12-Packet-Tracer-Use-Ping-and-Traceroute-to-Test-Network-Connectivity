@@ -1,5 +1,9 @@
 # Ex. No: 12 – Packet Tracer: Use Ping and Traceroute to Test Network Connectivity
-# Date: ______________________
+# Date: 09/12/2026
+
+## NAME : JENOVIYA D
+
+## REGISTER NO : 212225040151
 ________________________________________<br>
 # Objective
 To test and restore IPv4 and IPv6 network connectivity using diagnostic commands (ping and tracert), identify faults, and verify proper routing between end devices in a dual-stack (IPv4 + IPv6) topology.<br>
@@ -17,6 +21,8 @@ ________________________________________<br>
 ________________________________________<br>
 # Network Topology Diagram
 (Insert your Packet Tracer screenshot showing R1 ↔ R2 ↔ R3 with PCs PC1–PC4 connected.)<br>
+<img width="1230" height="776" alt="Screenshot 2026-12-08 181805" src="https://github.com/user-attachments/assets/a8d19cdb-8ab9-4ae0-a78e-4361d09d525e" />
+
 ________________________________________<br>
 Addressing Table<br>
 Device	Interface	IPv4 Address / Subnet Mask	IPv6 Address / Prefix	Default Gateway<br>
@@ -119,9 +125,47 @@ show ipv6 interface brief	Verify IPv6 interface status<br>
 ________________________________________
 # Output (Attach Screenshots)
 • Command outputs (ipconfig, ipv6config, ping, tracert) for PCs.<br>
+
+## R1:
+<img width="871" height="1078" alt="Screenshot 2026-12-09 082646" src="https://github.com/user-attachments/assets/51130245-a7c6-4c52-a8c3-8ac27833587a" />
+
+## R2:
+<img width="810" height="1078" alt="Screenshot 2026-12-09 082657" src="https://github.com/user-attachments/assets/42c3b0a1-984c-4b00-8c24-a7e797fc0c4a" />
+
+## R3:
+<img width="746" height="1078" alt="Screenshot 2026-12-09 082704" src="https://github.com/user-attachments/assets/85cf64f8-1ead-4914-bba2-ee14f12b56fa" />
+
+## PC1:
+<img width="697" height="956" alt="Screenshot 2026-12-09 082615" src="https://github.com/user-attachments/assets/1e16667b-cabc-4f41-9fd1-b721958bc280" />
+
+## PC2 :
+<img width="706" height="1078" alt="Screenshot 2026-12-09 082633" src="https://github.com/user-attachments/assets/64d5f41e-9403-481d-9dda-bbbb616a40c2" />
+
+
 • Router interface and routing tables.<br>
+## R1:
+<img width="871" height="1078" alt="Screenshot 2026-12-09 082646" src="https://github.com/user-attachments/assets/51130245-a7c6-4c52-a8c3-8ac27833587a" />
+
+## R2:
+<img width="810" height="1078" alt="Screenshot 2026-12-09 082657" src="https://github.com/user-attachments/assets/42c3b0a1-984c-4b00-8c24-a7e797fc0c4a" />
+
+## R3:
+<img width="746" height="1078" alt="Screenshot 2026-12-09 082704" src="https://github.com/user-attachments/assets/85cf64f8-1ead-4914-bba2-ee14f12b56fa" />
+
+
 • Successful ping results after fixes.<br>
+
+<img width="610" height="1078" alt="Screenshot 2026-12-09 084440" src="https://github.com/user-attachments/assets/f8826cc7-66be-4fc4-a12e-b186faf2dff3" />
+
+<img width="760" height="1078" alt="Screenshot 2026-12-09 084504" src="https://github.com/user-attachments/assets/3a88dab6-c58f-4251-ae38-8237c17c2a2e" />
+
+<img width="775" height="1078" alt="Screenshot 2026-12-09 085143" src="https://github.com/user-attachments/assets/be5a46d5-f33e-4a58-baf2-81beacb6c8d8" />
+
+<img width="763" height="1078" alt="Screenshot 2026-12-09 085236" src="https://github.com/user-attachments/assets/64e49cd5-907a-4fd9-9765-80ff95ecaf7d" />
+
 ________________________________________<br>
-# Result
+
+
+# Result :
 IPv4 and IPv6 connectivity issues were diagnosed and resolved using ping and tracert commands. Routers and PCs achieved full dual-stack communication after correcting configuration errors, confirming network restoration and routing accuracy.<br>
 
